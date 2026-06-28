@@ -1,0 +1,9 @@
+[project]
+name = "spectral-generative-flow-models"
+version = "0.1.0"
+description = "Compact SGFM reproduction on sklearn Digits"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

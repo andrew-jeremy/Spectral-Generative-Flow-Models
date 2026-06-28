@@ -1,0 +1,13 @@
+seed: 7
+dataset: sklearn_digits
+batch_size: 128
+epochs: 3
+lr: 0.001
+hidden_dim: 64
+time_dim: 32
+label_dim: 16
+diffusion_steps: 100
+lambda_phys: 0.0005
+lambda_boundary: 0.05
+val_fraction: 0.15
+test_fraction: 0.20
